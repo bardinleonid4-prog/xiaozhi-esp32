@@ -9,7 +9,8 @@
                 "camera_vflip": false
             },
             "sdkconfig_append": [
-                "CONFIG_LCD_GC9A01_240X240=y"
+                "CONFIG_LCD_GC9A01_240X240=y",
+                "CONFIG_CAMERA_OV5640=y"
             ]
         }
     ]
